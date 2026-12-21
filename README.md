@@ -6,7 +6,7 @@ Questo repository contiene il sito web di **HR Logistic**, un'azienda leader nei
 
 - **index.html** – la pagina principale del sito web con sezioni sui servizi offerti, chi siamo, flotta e contatti.
 - **style.css** – il foglio di stile utilizzato per il layout e l'aspetto del sito.
-- **logo.png** – il logo ufficiale di HR Logistic.
+- **images/** – logo e foto della flotta in formato WebP, già ottimizzati per il web.
 
 ## Come contribuire
 
